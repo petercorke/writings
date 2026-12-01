@@ -1,7 +1,18 @@
 {
- "checked": "2026-11-01T20:08Z",
+ "checked": "2026-12-01T20:08Z",
  "links": 274,
  "problems": [
+  {
+   "topic": "introduction",
+   "topic_title": "Introduction",
+   "heading": "Robot fiction",
+   "title": "Rossum’s Universal Robots (the play)",
+   "url": "https://www.gutenberg.org/ebooks/59112",
+   "kind": "broken",
+   "status": 503,
+   "final": null,
+   "since": "2026-12-01"
+  },
   {
    "topic": "introduction",
    "topic_title": "Introduction",
@@ -14,35 +25,13 @@
    "since": "2026-09-30"
   },
   {
-   "topic": "introduction",
-   "topic_title": "Introduction",
-   "heading": "Robots, cybernetics and artificial intelligence",
-   "title": "The Ratio Club: A Hub of British Cybernetics (PDF)",
-   "url": "https://www.sussex.ac.uk/Users/philh/pubs/Ratio2.pdf",
-   "kind": "noanswer",
-   "status": 0,
-   "final": null,
-   "since": "2026-11-01"
-  },
-  {
    "topic": "mobile-robots",
    "topic_title": "Mobile robot vehicles",
    "heading": "General",
    "title": "Open-source software and tutorial for quadrotors",
    "url": "http://www.openflyer.org/",
-   "kind": "noanswer",
-   "status": 0,
-   "final": null,
-   "since": "2026-11-01"
-  },
-  {
-   "topic": "mobile-robots",
-   "topic_title": "Mobile robot vehicles",
-   "heading": "General",
-   "title": "Thesis of Paul Pounds",
-   "url": "https://openresearch-repository.anu.edu.au/bitstreams/e0b72a87-51b4-4f0a-876b-9b93a856eab0/download",
    "kind": "broken",
-   "status": 503,
+   "status": 0,
    "final": null,
    "since": "2026-11-01"
   },
@@ -105,17 +94,6 @@
    "topic": "localization",
    "topic_title": "Localization and mapping",
    "heading": "GPS",
-   "title": "GPS constellation status",
-   "url": "https://www.navcen.uscg.gov/gps-constellation",
-   "kind": "broken",
-   "status": 403,
-   "final": null,
-   "since": "2026-11-01"
-  },
-  {
-   "topic": "localization",
-   "topic_title": "Localization and mapping",
-   "heading": "GPS",
    "title": "GPS info from Navigation Center (US Coast Guard)",
    "url": "https://www.navcen.uscg.gov/?pageName=GPS",
    "kind": "broken",
@@ -133,17 +111,6 @@
    "status": 200,
    "final": "https://www.newtonproject.ox.ac.uk/",
    "since": "2026-09-30"
-  },
-  {
-   "topic": "light-color",
-   "topic_title": "Light and color",
-   "heading": "General",
-   "title": "The CIE XYZ and xyY Color spaces",
-   "url": "https://graphics.stanford.edu/courses/cs148-10-summer/docs/2010--kerr--cie_xyz.pdf",
-   "kind": "noanswer",
-   "status": 0,
-   "final": null,
-   "since": "2026-11-01"
   },
   {
    "topic": "feature-extraction",
@@ -179,28 +146,6 @@
    "since": "2026-09-30"
   },
   {
-   "topic": "image-formation",
-   "topic_title": "Image formation",
-   "heading": "General",
-   "title": "Flash applets on some technical aspects of photography",
-   "url": "https://graphics.stanford.edu/courses/cs178/applets/",
-   "kind": "noanswer",
-   "status": 0,
-   "final": null,
-   "since": "2026-11-01"
-  },
-  {
-   "topic": "image-formation",
-   "topic_title": "Image formation",
-   "heading": "General",
-   "title": "Lightfield cameras",
-   "url": "https://graphics.stanford.edu/papers/CameraArray/CameraArray.mp4",
-   "kind": "noanswer",
-   "status": 0,
-   "final": null,
-   "since": "2026-11-01"
-  },
-  {
    "topic": "multiple-images",
    "topic_title": "Using multiple images",
    "heading": "General",
@@ -225,13 +170,13 @@
   {
    "topic": "multiple-images",
    "topic_title": "Using multiple images",
-   "heading": "Software",
-   "title": "Ceres Solver",
-   "url": "http://ceres-solver.org",
+   "heading": "Image sequence datasets",
+   "title": "EISATS",
+   "url": "https://cerv.aut.ac.nz/eisats/",
    "kind": "noanswer",
    "status": 0,
    "final": null,
-   "since": "2026-11-01"
+   "since": "2026-12-01"
   },
   {
    "topic": "multiple-images",
@@ -248,34 +193,23 @@
    "topic": "multiple-images",
    "topic_title": "Using multiple images",
    "heading": "Software",
-   "title": "Multiple View geometry MATLAB functions",
-   "url": "https://www.robots.ox.ac.uk/~vgg/hzbook/code/",
+   "title": "Open3D",
+   "url": "https://www.open3d.org",
    "kind": "noanswer",
    "status": 0,
    "final": null,
-   "since": "2026-11-01"
+   "since": "2026-12-01"
   },
   {
-   "topic": "multiple-images",
-   "topic_title": "Using multiple images",
-   "heading": "Software",
-   "title": "Sparse Bundle Adjustment (SBA)",
-   "url": "https://users.ics.forth.gr/~lourakis/sba/",
+   "topic": "visual-servoing",
+   "topic_title": "Vision-based control",
+   "heading": "Publications",
+   "title": "PhD thesis of Francois Chaumette",
+   "url": "https://www.irisa.fr/lagadic/publi/publi/Chaumette90b-eng.html",
    "kind": "broken",
-   "status": 0,
+   "status": 403,
    "final": null,
-   "since": "2026-09-30"
-  },
-  {
-   "topic": "multiple-images",
-   "topic_title": "Using multiple images",
-   "heading": "Stereo datasets",
-   "title": "Oxford VGG multi-view data",
-   "url": "https://www.robots.ox.ac.uk/~vgg/data/data-mview.html",
-   "kind": "noanswer",
-   "status": 0,
-   "final": null,
-   "since": "2026-11-01"
+   "since": "2026-12-01"
   },
   {
    "topic": "visual-servoing",
@@ -291,6 +225,17 @@
   {
    "topic": "visual-servoing",
    "topic_title": "Vision-based control",
+   "heading": "Software",
+   "title": "ViSP for Visual Servoing",
+   "url": "https://www.irisa.fr/lagadic/pdf/2005_ieee_ram_marchand.pdf",
+   "kind": "broken",
+   "status": 403,
+   "final": null,
+   "since": "2026-12-01"
+  },
+  {
+   "topic": "visual-servoing",
+   "topic_title": "Vision-based control",
    "heading": "Videos",
    "title": "Visual servoing, IBVS, PBVS, 2.5D",
    "url": "https://www.irisa.fr/lagadic/visp/visual-servoing.html",
@@ -301,9 +246,9 @@
   }
  ],
  "counts": {
-  "broken": 12,
+  "broken": 13,
   "moved": 6,
   "homepage": 1,
-  "noanswer": 8
+  "noanswer": 2
  }
 }
