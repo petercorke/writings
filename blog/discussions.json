@@ -1,7 +1,15 @@
 {
- "generated": "2026-11-28T19:32:58Z",
+ "generated": "2026-12-18T19:32:34Z",
  "owner": "petercorke",
  "items": [
+  {
+   "date": "2026-12-17T23:41:56Z",
+   "title": "v1.6.0 released",
+   "url": "https://github.com/petercorke/bdsim/discussions/292",
+   "repo": "bdsim",
+   "category": "Announcements",
+   "excerpt": "Highlights New bdlint command: checks .bd block diagram files, and fixes the problems that have only one right answer (--fix) New blocklint command: checks block classes, including your own, for their methods…"
+  },
   {
    "date": "2026-11-28T01:09:46Z",
    "title": "2.5.0 just released",
