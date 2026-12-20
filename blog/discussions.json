@@ -1,7 +1,15 @@
 {
- "generated": "2026-12-18T19:32:34Z",
+ "generated": "2026-12-20T19:32:41Z",
  "owner": "petercorke",
  "items": [
+  {
+   "date": "2026-12-20T06:54:19Z",
+   "title": "v1.6.0 released",
+   "url": "https://github.com/petercorke/robotics-toolbox-python/discussions/1085",
+   "repo": "robotics-toolbox-python",
+   "category": "Announcements",
+   "excerpt": "A lot of TLC for mobile robotics, a new multi-waypoint Cartesian path, new notebooks, and a lot of bug fixes. Highlights Correctness fix in inverse dynamics (RNE). Robot.rne() — used by every URDF/ETS-based robot's…"
+  },
   {
    "date": "2026-12-17T23:41:56Z",
    "title": "v1.6.0 released",
