@@ -1,8 +1,8 @@
 {
-    "generated": "2026-12-18T22:02Z",
+    "generated": "2026-12-25T22:02Z",
     "about": "Robotics Toolbox for MATLAB usage. \"check\": RTB 9.10, 10.0 or 10.1 started in MATLAB (detail = MATLAB release). \"download\": a zip from petercorke.com/RTB/ (detail = file). users = distinct IP addresses in the period, counted with a monthly key and never stored.",
     "countries": "ISO 3166 alpha-2; IP to country data by DB-IP (https://db-ip.com), CC BY 4.0",
-    "geo": "geo: rebuilt, 366769 IPv4 and 344474 IPv6 ranges",
+    "geo": "geo: current",
     "check": {
         "months": {
             "2026-11": {
@@ -230,105 +230,125 @@
             "2026-12": {
                 "by_detail": {
                     "R2025a": {
-                        "count": 365,
-                        "users": 91
+                        "count": 538,
+                        "users": 126
                     },
                     "R2025b": {
-                        "count": 423,
-                        "users": 72
-                    },
-                    "R2021b": {
-                        "count": 185,
-                        "users": 64
+                        "count": 662,
+                        "users": 113
                     },
                     "R2024b": {
-                        "count": 480,
-                        "users": 60
+                        "count": 722,
+                        "users": 83
                     },
-                    "R2026a": {
-                        "count": 270,
-                        "users": 49
-                    },
-                    "R2022b": {
-                        "count": 282,
-                        "users": 47
+                    "R2021b": {
+                        "count": 194,
+                        "users": 69
                     },
                     "R2024a": {
-                        "count": 164,
-                        "users": 45
+                        "count": 266,
+                        "users": 68
+                    },
+                    "R2022b": {
+                        "count": 389,
+                        "users": 67
+                    },
+                    "R2026a": {
+                        "count": 319,
+                        "users": 60
                     },
                     "R2023b": {
-                        "count": 93,
-                        "users": 23
+                        "count": 152,
+                        "users": 36
                     },
                     "R2023a": {
-                        "count": 69,
-                        "users": 20
+                        "count": 105,
+                        "users": 25
                     },
                     "R2026b": {
-                        "count": 125,
-                        "users": 18
+                        "count": 225,
+                        "users": 24
                     },
                     "unknown": {
-                        "count": 14,
-                        "users": 12
+                        "count": 16,
+                        "users": 14
                     },
                     "R2022a": {
                         "count": 7,
                         "users": 4
                     },
                     "R2021a": {
-                        "count": 1,
-                        "users": 1
+                        "count": 6,
+                        "users": 3
+                    },
+                    "R2027a": {
+                        "count": 8,
+                        "users": 3
                     }
                 },
                 "by_country": {
                     "CN": {
-                        "count": 1532,
-                        "users": 238
+                        "count": 2263,
+                        "users": 354
                     },
                     "FR": {
-                        "count": 204,
-                        "users": 68
+                        "count": 207,
+                        "users": 70
                     },
                     "TW": {
-                        "count": 205,
-                        "users": 42
+                        "count": 247,
+                        "users": 50
                     },
                     "US": {
-                        "count": 180,
-                        "users": 24
+                        "count": 260,
+                        "users": 29
                     },
                     "CO": {
                         "count": 29,
                         "users": 19
                     },
                     "DZ": {
-                        "count": 19,
-                        "users": 11
+                        "count": 24,
+                        "users": 15
                     },
-                    "LB": {
-                        "count": 86,
-                        "users": 9
+                    "EG": {
+                        "count": 83,
+                        "users": 15
                     },
                     "JP": {
-                        "count": 23,
-                        "users": 8
+                        "count": 32,
+                        "users": 14
+                    },
+                    "IQ": {
+                        "count": 24,
+                        "users": 13
+                    },
+                    "LB": {
+                        "count": 93,
+                        "users": 12
+                    },
+                    "HK": {
+                        "count": 30,
+                        "users": 9
+                    },
+                    "OM": {
+                        "count": 118,
+                        "users": 9
                     },
                     "NL": {
                         "count": 10,
                         "users": 8
+                    },
+                    "SG": {
+                        "count": 45,
+                        "users": 7
                     },
                     "ID": {
                         "count": 9,
                         "users": 6
                     },
                     "KR": {
-                        "count": 24,
-                        "users": 6
-                    },
-                    "SG": {
-                        "count": 26,
+                        "count": 25,
                         "users": 6
                     },
                     "VN": {
@@ -343,36 +363,28 @@
                         "count": 5,
                         "users": 4
                     },
-                    "EG": {
-                        "count": 9,
-                        "users": 4
-                    },
                     "ES": {
                         "count": 8,
-                        "users": 4
-                    },
-                    "HK": {
-                        "count": 6,
-                        "users": 4
-                    },
-                    "IQ": {
-                        "count": 4,
-                        "users": 4
-                    },
-                    "OM": {
-                        "count": 15,
                         "users": 4
                     },
                     "IE": {
                         "count": 5,
                         "users": 3
                     },
-                    "NO": {
+                    "PL": {
+                        "count": 15,
+                        "users": 3
+                    },
+                    "GB": {
                         "count": 3,
                         "users": 2
                     },
-                    "PL": {
-                        "count": 12,
+                    "IT": {
+                        "count": 2,
+                        "users": 2
+                    },
+                    "NO": {
+                        "count": 3,
                         "users": 2
                     },
                     "TN": {
@@ -383,11 +395,11 @@
                         "count": 9,
                         "users": 2
                     },
-                    "FI": {
-                        "count": 1,
+                    "AU": {
+                        "count": 6,
                         "users": 1
                     },
-                    "IT": {
+                    "FI": {
                         "count": 1,
                         "users": 1
                     },
@@ -415,34 +427,6 @@
             }
         },
         "daily": {
-            "2026-10-19": {
-                "count": 246,
-                "users": 65
-            },
-            "2026-10-20": {
-                "count": 341,
-                "users": 44
-            },
-            "2026-10-21": {
-                "count": 89,
-                "users": 40
-            },
-            "2026-10-22": {
-                "count": 81,
-                "users": 26
-            },
-            "2026-10-23": {
-                "count": 114,
-                "users": 41
-            },
-            "2026-10-24": {
-                "count": 55,
-                "users": 20
-            },
-            "2026-10-25": {
-                "count": 51,
-                "users": 20
-            },
             "2026-10-26": {
                 "count": 34,
                 "users": 13
@@ -658,6 +642,34 @@
             "2026-12-18": {
                 "count": 55,
                 "users": 23
+            },
+            "2026-12-19": {
+                "count": 96,
+                "users": 31
+            },
+            "2026-12-20": {
+                "count": 98,
+                "users": 24
+            },
+            "2026-12-21": {
+                "count": 279,
+                "users": 52
+            },
+            "2026-12-22": {
+                "count": 193,
+                "users": 52
+            },
+            "2026-12-23": {
+                "count": 92,
+                "users": 26
+            },
+            "2026-12-24": {
+                "count": 202,
+                "users": 46
+            },
+            "2026-12-25": {
+                "count": 171,
+                "users": 36
             }
         },
         "monthly_totals": {
@@ -674,8 +686,8 @@
                 "users": 774
             },
             "2026-12": {
-                "count": 2478,
-                "users": 498
+                "count": 3609,
+                "users": 678
             }
         }
     },
@@ -810,18 +822,30 @@
             "2026-12": {
                 "by_detail": {
                     "current/robot-9.10.zip": {
-                        "count": 16,
-                        "users": 16
+                        "count": 25,
+                        "users": 24
+                    },
+                    "current/robot-9.3.zip": {
+                        "count": 6,
+                        "users": 1
                     }
                 },
                 "by_country": {
                     "CN": {
-                        "count": 7,
-                        "users": 7
+                        "count": 19,
+                        "users": 13
+                    },
+                    "HK": {
+                        "count": 2,
+                        "users": 2
                     },
                     "US": {
                         "count": 2,
                         "users": 2
+                    },
+                    "DZ": {
+                        "count": 1,
+                        "users": 1
                     },
                     "EG": {
                         "count": 1,
@@ -831,7 +855,7 @@
                         "count": 1,
                         "users": 1
                     },
-                    "HK": {
+                    "IT": {
                         "count": 1,
                         "users": 1
                     },
@@ -855,30 +879,6 @@
             }
         },
         "daily": {
-            "2026-10-19": {
-                "count": 3,
-                "users": 2
-            },
-            "2026-10-20": {
-                "count": 1,
-                "users": 1
-            },
-            "2026-10-21": {
-                "count": 5,
-                "users": 5
-            },
-            "2026-10-22": {
-                "count": 11,
-                "users": 4
-            },
-            "2026-10-24": {
-                "count": 1,
-                "users": 1
-            },
-            "2026-10-25": {
-                "count": 1,
-                "users": 1
-            },
             "2026-10-26": {
                 "count": 1,
                 "users": 1
@@ -1042,6 +1042,26 @@
             "2026-12-18": {
                 "count": 2,
                 "users": 2
+            },
+            "2026-12-19": {
+                "count": 6,
+                "users": 1
+            },
+            "2026-12-20": {
+                "count": 4,
+                "users": 3
+            },
+            "2026-12-21": {
+                "count": 1,
+                "users": 1
+            },
+            "2026-12-23": {
+                "count": 3,
+                "users": 3
+            },
+            "2026-12-24": {
+                "count": 1,
+                "users": 1
             }
         },
         "monthly_totals": {
@@ -1670,8 +1690,8 @@
                 "users": 54
             },
             "2026-12": {
-                "count": 16,
-                "users": 16
+                "count": 31,
+                "users": 25
             }
         }
     },
@@ -1688,11 +1708,11 @@
             "2026-09": 125,
             "2026-10": 82,
             "2026-11": 64,
-            "2026-12": 20
+            "2026-12": 33
         },
         "by_country": {
-            "China": 331,
-            "United States": 195,
+            "China": 339,
+            "United States": 196,
             "Spain": 76,
             "United Kingdom": 50,
             "Egypt": 34,
@@ -1703,12 +1723,12 @@
             "Japan": 22,
             "Finland": 21,
             "Canada": 17,
-            "Italy": 13,
-            "Germany": 13,
+            "Italy": 14,
+            "Germany": 14,
             "Poland": 13,
             "Australia": 13,
+            "Algeria": 11,
             "Peru": 10,
-            "Algeria": 9,
             "Ecuador": 9,
             "Malaysia": 9,
             "Chile": 9,
