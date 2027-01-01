@@ -1,18 +1,7 @@
 {
- "checked": "2026-12-01T20:08Z",
+ "checked": "2027-01-01T20:08Z",
  "links": 274,
  "problems": [
-  {
-   "topic": "introduction",
-   "topic_title": "Introduction",
-   "heading": "Robot fiction",
-   "title": "Rossum’s Universal Robots (the play)",
-   "url": "https://www.gutenberg.org/ebooks/59112",
-   "kind": "broken",
-   "status": 503,
-   "final": null,
-   "since": "2026-12-01"
-  },
   {
    "topic": "introduction",
    "topic_title": "Introduction",
@@ -23,6 +12,72 @@
    "status": 0,
    "final": null,
    "since": "2026-09-30"
+  },
+  {
+   "topic": "introduction",
+   "topic_title": "Introduction",
+   "heading": "Robots, society and ethics",
+   "title": "Beyond AI: Creating the Conscience of the Machine",
+   "url": "https://www.amazon.com/Beyond-AI-Creating-Conscience-Machine/dp/1591025117/ref=sr_1_1?s=books&ie=UTF8&qid=1413838531&sr=1-1&keywords=creating+the+conscience+machine",
+   "kind": "broken",
+   "status": 503,
+   "final": null,
+   "since": "2027-01-01"
+  },
+  {
+   "topic": "introduction",
+   "topic_title": "Introduction",
+   "heading": "Robots, society and ethics",
+   "title": "Governing Lethal Behaviour in Autonomous Robots",
+   "url": "https://www.amazon.com/Governing-Lethal-Behavior-Autonomous-Robots/dp/1420085948/ref=sr_1_1?ie=UTF8&s=books&qid=1239284045&sr=8-1%22",
+   "kind": "broken",
+   "status": 503,
+   "final": null,
+   "since": "2027-01-01"
+  },
+  {
+   "topic": "introduction",
+   "topic_title": "Introduction",
+   "heading": "Robots, society and ethics",
+   "title": "Love and Sex with Robots: The evolution of human-robot relationships",
+   "url": "https://www.amazon.com/Love-Sex-Robots-Human-Robot-Relationships/dp/0061359807/ref=sr_1_1?s=books&ie=UTF8&qid=1413838361&sr=1-1&keywords=love+sex+robot",
+   "kind": "broken",
+   "status": 503,
+   "final": null,
+   "since": "2027-01-01"
+  },
+  {
+   "topic": "introduction",
+   "topic_title": "Introduction",
+   "heading": "Robots, society and ethics",
+   "title": "The Lights in the Tunnel: Automation, Accelerating Technology and the Economy of the Future",
+   "url": "https://www.amazon.com/Lights-Tunnel-Automation-Accelerating-Technology/dp/1448659817/ref=sr_1_1?s=books&ie=UTF8&qid=1413838591&sr=1-1&keywords=lights+in+the+tunnel+future+economy",
+   "kind": "broken",
+   "status": 503,
+   "final": null,
+   "since": "2027-01-01"
+  },
+  {
+   "topic": "introduction",
+   "topic_title": "Introduction",
+   "heading": "Robots, society and ethics",
+   "title": "The Second Machine Age: Work, Progress, and Prosperity in a Time of Brilliant Technologies",
+   "url": "https://www.amazon.com/Second-Machine-Age-Prosperity-Technologies/dp/0393239357/ref=sr_1_1?s=books&ie=UTF8&qid=1413838414&sr=1-1&keywords=second+machine+age",
+   "kind": "broken",
+   "status": 503,
+   "final": null,
+   "since": "2027-01-01"
+  },
+  {
+   "topic": "position-orientation",
+   "topic_title": "Representing position and orientation",
+   "heading": "Misc",
+   "title": "Print your own coordinate frame out of plastic!",
+   "url": "https://www.thingiverse.com/thing:34602",
+   "kind": "broken",
+   "status": 403,
+   "final": null,
+   "since": "2027-01-01"
   },
   {
    "topic": "mobile-robots",
@@ -42,7 +97,7 @@
    "title": "Analysis of Mobile Robot Navigation Algorithms in Unknown Environments",
    "url": "https://robotics.ee.uwa.edu.au/theses/2010-Navigation-Ng-PhD.pdf",
    "kind": "broken",
-   "status": 520,
+   "status": 530,
    "final": null,
    "since": "2026-11-01"
   },
@@ -93,13 +148,24 @@
   {
    "topic": "localization",
    "topic_title": "Localization and mapping",
-   "heading": "GPS",
-   "title": "GPS info from Navigation Center (US Coast Guard)",
-   "url": "https://www.navcen.uscg.gov/?pageName=GPS",
+   "heading": "Particle filter",
+   "title": "Particle Filter Theory and Practice with Positioning",
+   "url": "https://www.diva-portal.org/smash/get/diva2:360880/FULLTEXT01.pdf",
    "kind": "broken",
    "status": 403,
    "final": null,
-   "since": "2026-11-01"
+   "since": "2027-01-01"
+  },
+  {
+   "topic": "localization",
+   "topic_title": "Localization and mapping",
+   "heading": "SLAM",
+   "title": "Tim Bailey's home page",
+   "url": "https://www-personal.acfr.usyd.edu.au/tbailey",
+   "kind": "noanswer",
+   "status": 0,
+   "final": null,
+   "since": "2027-01-01"
   },
   {
    "topic": "light-color",
@@ -111,6 +177,28 @@
    "status": 200,
    "final": "https://www.newtonproject.ox.ac.uk/",
    "since": "2026-09-30"
+  },
+  {
+   "topic": "light-color",
+   "topic_title": "Light and color",
+   "heading": "General",
+   "title": "Pantone colour chart",
+   "url": "https://www.pantone-colours.com",
+   "kind": "noanswer",
+   "status": 0,
+   "final": null,
+   "since": "2027-01-01"
+  },
+  {
+   "topic": "light-color",
+   "topic_title": "Light and color",
+   "heading": "Spectral data",
+   "title": "Cone response, CIE functions",
+   "url": "http://www.cvrl.org/",
+   "kind": "noanswer",
+   "status": 0,
+   "final": null,
+   "since": "2027-01-01"
   },
   {
    "topic": "feature-extraction",
@@ -135,6 +223,17 @@
    "since": "2026-09-30"
   },
   {
+   "topic": "feature-extraction",
+   "topic_title": "Image feature extraction",
+   "heading": "Scale space",
+   "title": "Introduction to Scale-Space Theory",
+   "url": "https://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.95.9204&rep=rep1&type=pdf",
+   "kind": "noanswer",
+   "status": 0,
+   "final": null,
+   "since": "2027-01-01"
+  },
+  {
    "topic": "image-formation",
    "topic_title": "Image formation",
    "heading": "General",
@@ -144,6 +243,17 @@
    "status": 0,
    "final": null,
    "since": "2026-09-30"
+  },
+  {
+   "topic": "image-formation",
+   "topic_title": "Image formation",
+   "heading": "MATLAB software",
+   "title": "Camera Calibration Toolbox for Matlab",
+   "url": "https://robots.stanford.edu/cs223b04/JeanYvesCalib/",
+   "kind": "noanswer",
+   "status": 0,
+   "final": null,
+   "since": "2027-01-01"
   },
   {
    "topic": "multiple-images",
@@ -173,7 +283,7 @@
    "heading": "Image sequence datasets",
    "title": "EISATS",
    "url": "https://cerv.aut.ac.nz/eisats/",
-   "kind": "noanswer",
+   "kind": "broken",
    "status": 0,
    "final": null,
    "since": "2026-12-01"
@@ -190,26 +300,15 @@
    "since": "2026-09-30"
   },
   {
-   "topic": "multiple-images",
-   "topic_title": "Using multiple images",
-   "heading": "Software",
-   "title": "Open3D",
-   "url": "https://www.open3d.org",
-   "kind": "noanswer",
-   "status": 0,
-   "final": null,
-   "since": "2026-12-01"
-  },
-  {
    "topic": "visual-servoing",
    "topic_title": "Vision-based control",
    "heading": "Publications",
-   "title": "PhD thesis of Francois Chaumette",
-   "url": "https://www.irisa.fr/lagadic/publi/publi/Chaumette90b-eng.html",
-   "kind": "broken",
-   "status": 403,
+   "title": "Visual Control of Robots: High-Performance Visual Servoing",
+   "url": "https://eprints.qut.edu.au/34313/",
+   "kind": "noanswer",
+   "status": 0,
    "final": null,
-   "since": "2026-12-01"
+   "since": "2027-01-01"
   },
   {
    "topic": "visual-servoing",
@@ -225,17 +324,6 @@
   {
    "topic": "visual-servoing",
    "topic_title": "Vision-based control",
-   "heading": "Software",
-   "title": "ViSP for Visual Servoing",
-   "url": "https://www.irisa.fr/lagadic/pdf/2005_ieee_ram_marchand.pdf",
-   "kind": "broken",
-   "status": 403,
-   "final": null,
-   "since": "2026-12-01"
-  },
-  {
-   "topic": "visual-servoing",
-   "topic_title": "Vision-based control",
    "heading": "Videos",
    "title": "Visual servoing, IBVS, PBVS, 2.5D",
    "url": "https://www.irisa.fr/lagadic/visp/visual-servoing.html",
@@ -246,9 +334,9 @@
   }
  ],
  "counts": {
-  "broken": 13,
+  "broken": 17,
   "moved": 6,
   "homepage": 1,
-  "noanswer": 2
+  "noanswer": 6
  }
 }
